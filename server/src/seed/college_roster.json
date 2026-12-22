@@ -1,0 +1,7 @@
+[
+  { "id": "staff-1", "name": "Ramesh Kumar", "role": "Hostel Security", "phone": "9876543210" },
+  { "id": "staff-2", "name": "Lakshmi Devi", "role": "Canteen Support", "phone": "9876543211" },
+  { "id": "staff-3", "name": "Suresh Babu", "role": "Campus Housekeeping", "phone": "9876543212" },
+  { "id": "staff-4", "name": "Kavita Rao", "role": "Library Attendant", "phone": "9876543213" },
+  { "id": "staff-5", "name": "Mohan Das", "role": "Sports Complex Caretaker", "phone": "9876543214" }
+]
